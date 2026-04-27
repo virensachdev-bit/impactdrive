@@ -1,0 +1,14 @@
+{
+  "name": "impactdrive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Technical Leads and QA work tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check script.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
